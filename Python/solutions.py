@@ -31,3 +31,4 @@ def remove_duplicates(s):
 print(remove_duplicates("hello"))
 print(remove_duplicates("programming"))
 
+#solutins of the problems are given above. You can run the code to see the results.
