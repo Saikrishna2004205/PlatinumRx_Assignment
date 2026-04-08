@@ -1,0 +1,16 @@
+A. Given the below data structure (assume data in separate worksheets of the same workbook),
+describe/discuss the solution in detail for the following :-
+
+1. populate 'ticket_created_at' column in feedbacks table with 'created_at' column of corresponding
+ticket
+
+=VLOOKUP(A2, ticket!E:B, 2, FALSE)
+
+2. fetch outlet-wise count of tickets created AND closed in -
+a. the same day
+
+=COUNTIFS(created_at, "=closed_at")
+
+b. same hour of the same day
+
+=HOUR(created_at)=HOUR(closed_at)
